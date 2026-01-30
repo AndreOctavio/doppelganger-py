@@ -4,8 +4,8 @@ Simple CLI mock server. Uses a JSON spec to setup a web server with stubbed resu
 
 Available in three implementations:
 - **Python** - Uses Flask
-- **Go** - Uses the Golang Gin framework (Link to be updated)
-- **TypeScript** - Uses Express.js (Link to be updated) 
+- **Go** - Uses the Golang Gin framework [[doppelganger](https://github.com/dsa-ferreira/doppelganger)]
+- **TypeScript** - Uses Express.js ([doppelganger-ts](https://github.com/AndreOctavio/doppelganger-ts))
 
 ## Current Features
 
